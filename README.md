@@ -42,6 +42,8 @@ One of my most ambitious and time-intensive projects, built to deliver a modern 
 ### [Medo JR 99 Portfolio](https://meedojr1.github.io/MEDO-JR-99-Portfolio/)
 This website explains everything about me in detail and why I entered the field of programming.
 
+### [Colmbian Cartel](https://meedojr1.github.io/Colmbian-Cartel/)
+This is one of the most challenging sites I’ve worked on; it belongs to a gang in MTA: San Andreas known as the Colombian Cartel.
 ---
 
 ## 📊 GitHub Stats

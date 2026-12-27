@@ -36,14 +36,11 @@ Passionate Web Developer with **1.5 years of hands-on experience** building mode
 
 ## 🌟 Featured Project
 
-### [Medo JR 99 ISLAMIC](https://meedojr1.github.io/MEDO-JR-99-ISLAMIC/)
+### [Noor Al-Islam](https://noor-al-islam-iota.vercel.app/)
 One of my most ambitious and time-intensive projects, built to deliver a modern and interactive Islamic web experience. It showcases my ability to combine frontend development, responsive design, interactive features, and attention to detail.
 
 ### [Medo JR 99 Portfolio](https://meedojr1.github.io/MEDO-JR-99-Portfolio/)
 This website explains everything about me in detail and why I entered the field of programming.
-
-### [Mexican-Cartel](https://meedojr1.github.io/Mexican-Cartel/)
-This is one of the most challenging sites I’ve worked on; it belongs to a gang in MTA: San Andreas known as the Mexican-Cartel.
 ---
 
 ## 📊 GitHub Stats
